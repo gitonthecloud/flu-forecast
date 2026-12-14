@@ -49,7 +49,7 @@ All rights and licensing remain with the original publisher.
 ![Flu Visits](images/flu_visits.jpg)
 ![Flu Lags](images/flu_lags.jpg)
 ![Partial Autocorrelation](images/partial_autocorr.jpg)
-![Lead Indicator Forecasts](images/lead_indicators_forecast.jpg)
+![Lead Indicator Forecasts](images/lead_indicator_forecast.jpg)
 ![8-week forecast](images/8wk_forecast.jpg)
 
 
