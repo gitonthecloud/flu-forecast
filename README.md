@@ -48,6 +48,8 @@ All rights and licensing remain with the original publisher.
 
 ![Flu Visits](images/flu_visits.jpg)
 
+![Flu Visits Periodogram](images/flu_visits_periodogram.jpg)
+
 ![Flu Lags](images/flu_lags.jpg)
 
 ![Partial Autocorrelation](images/partial_autocorr.jpg)
